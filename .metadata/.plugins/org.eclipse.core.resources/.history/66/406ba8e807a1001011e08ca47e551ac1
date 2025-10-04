@@ -1,0 +1,7 @@
+package com.cpLab10Sec4.repository;
+import org.springframework.data.repository.CrudRepository;
+
+import com.cpLab10Sec4.entity.*;
+public interface CustomerRepository extends CrudRepository<Customer,Long> {
+
+}
